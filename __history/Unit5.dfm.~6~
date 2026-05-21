@@ -1,0 +1,145 @@
+object Form5: TForm5
+  Left = 0
+  Top = 0
+  BiDiMode = bdRightToLeft
+  Caption = 'Form5'
+  ClientHeight = 473
+  ClientWidth = 606
+  Color = clBtnFace
+  Font.Charset = ANSI_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -16
+  Font.Name = 'Times New Roman'
+  Font.Style = [fsBold]
+  OldCreateOrder = False
+  ParentBiDiMode = False
+  PixelsPerInch = 96
+  TextHeight = 19
+  object Label1: TLabel
+    Left = 440
+    Top = 24
+    Width = 67
+    Height = 19
+    Caption = 'Num_club'
+    FocusControl = DBEdit1
+  end
+  object Label2: TLabel
+    Left = 440
+    Top = 56
+    Width = 67
+    Height = 19
+    Caption = 'Nom_club'
+    FocusControl = DBEdit2
+  end
+  object Label3: TLabel
+    Left = 440
+    Top = 96
+    Width = 57
+    Height = 19
+    Caption = 'code_wil'
+  end
+  object DBEdit1: TDBEdit
+    Left = 300
+    Top = 21
+    Width = 134
+    Height = 27
+    DataField = 'Num_club'
+    DataSource = DataSource1
+    TabOrder = 0
+  end
+  object DBEdit2: TDBEdit
+    Left = 160
+    Top = 55
+    Width = 274
+    Height = 27
+    DataField = 'Nom_club'
+    DataSource = DataSource1
+    TabOrder = 1
+  end
+  object DBLookupComboBox1: TDBLookupComboBox
+    Left = 289
+    Top = 96
+    Width = 145
+    Height = 27
+    TabOrder = 2
+  end
+  object DBGrid1: TDBGrid
+    Left = 13
+    Top = 134
+    Width = 473
+    Height = 292
+    DataSource = DataSource1
+    ReadOnly = True
+    TabOrder = 3
+    TitleFont.Charset = ANSI_CHARSET
+    TitleFont.Color = clWindowText
+    TitleFont.Height = -16
+    TitleFont.Name = 'Times New Roman'
+    TitleFont.Style = [fsBold]
+    Columns = <
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Num_club'
+        Visible = True
+      end
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Nom_club'
+        Width = 200
+        Visible = True
+      end
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'code_wil'
+        Visible = True
+      end>
+  end
+  object BitBtn1: TBitBtn
+    Left = 491
+    Top = 182
+    Width = 107
+    Height = 38
+    Caption = 'BitBtn1'
+    TabOrder = 4
+  end
+  object BitBtn2: TBitBtn
+    Left = 491
+    Top = 224
+    Width = 107
+    Height = 37
+    Caption = 'BitBtn2'
+    TabOrder = 5
+  end
+  object BitBtn3: TBitBtn
+    Left = 491
+    Top = 264
+    Width = 107
+    Height = 38
+    Caption = 'BitBtn3'
+    TabOrder = 6
+  end
+  object BitBtn4: TBitBtn
+    Left = 491
+    Top = 304
+    Width = 107
+    Height = 41
+    Caption = 'BitBtn4'
+    TabOrder = 7
+  end
+  object BitBtn5: TBitBtn
+    Left = 232
+    Top = 432
+    Width = 75
+    Height = 25
+    Caption = 'BitBtn5'
+    TabOrder = 8
+  end
+  object DataSource1: TDataSource
+    DataSet = DataModule2.Club
+    Left = 144
+    Top = 8
+  end
+end

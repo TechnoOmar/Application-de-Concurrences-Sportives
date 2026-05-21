@@ -1,0 +1,52 @@
+﻿unit Unit8;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.Grids, Vcl.DBGrids, Data.DB,
+  Vcl.StdCtrls, Vcl.Mask, Vcl.DBCtrls, Vcl.Buttons;
+
+type
+  TForm8 = class(TForm)
+    Label1: TLabel;
+    DataSource1: TDataSource;
+    DBGrid1: TDBGrid;
+    BitBtn1: TBitBtn;
+    BitBtn2: TBitBtn;
+    BitBtn3: TBitBtn;
+    BitBtn4: TBitBtn;
+    Edit1: TEdit;
+    procedure BitBtn2Click(Sender: TObject);
+  private
+    { Déclarations privées }
+  public
+    { Déclarations publiques }
+  end;
+
+var
+  Form8: TForm8;
+
+implementation
+
+{$R *.dfm}
+
+procedure TForm8.BitBtn2Click(Sender: TObject);
+begin
+if Edit1.Text<>'' then
+begin
+  if not DataModule2.Categorie_masculines.Locate('Cat_masculines', Edit1.Text, []) then
+  begin
+    DataModule2.Categorie_masculines.Insert;
+    DataModule2.Categorie_masculines.FieldByName('Cat_masculines').Value := Edit1.Text;
+    DataModule2.Categorie_masculines.Post;
+  end
+  else
+  ShowMessage(' اختر صنف اخر');
+
+end
+else
+ShowMessage('أدخل الصنف');
+end;
+
+end.

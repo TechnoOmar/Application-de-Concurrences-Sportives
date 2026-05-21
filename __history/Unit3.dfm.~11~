@@ -1,0 +1,289 @@
+object Form3: TForm3
+  Left = 0
+  Top = 0
+  BiDiMode = bdRightToLeft
+  Caption = 'Form3'
+  ClientHeight = 499
+  ClientWidth = 861
+  Color = clBtnFace
+  Font.Charset = ANSI_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -16
+  Font.Name = 'Times New Roman'
+  Font.Style = [fsBold]
+  OldCreateOrder = False
+  ParentBiDiMode = False
+  PixelsPerInch = 96
+  TextHeight = 19
+  object Label1: TLabel
+    Left = 704
+    Top = 16
+    Width = 114
+    Height = 19
+    Caption = 'Code_concurrent'
+  end
+  object Label2: TLabel
+    Left = 704
+    Top = 56
+    Width = 111
+    Height = 19
+    Caption = 'Nom_concurrent'
+  end
+  object Label3: TLabel
+    Left = 704
+    Top = 96
+    Width = 130
+    Height = 19
+    Caption = 'Prenom_concurrent'
+  end
+  object Label4: TLabel
+    Left = 704
+    Top = 136
+    Width = 85
+    Height = 19
+    Caption = 'Sexe_concur'
+  end
+  object Label5: TLabel
+    Left = 408
+    Top = 32
+    Width = 89
+    Height = 19
+    Caption = 'Class_concur'
+  end
+  object Label6: TLabel
+    Left = 408
+    Top = 72
+    Width = 106
+    Height = 19
+    Caption = 'Code_specialite'
+  end
+  object Label7: TLabel
+    Left = 408
+    Top = 120
+    Width = 67
+    Height = 19
+    Caption = 'Num_club'
+  end
+  object DBEdit1: TDBEdit
+    Left = 577
+    Top = 13
+    Width = 121
+    Height = 27
+    DataField = 'Code_concurrent'
+    DataSource = DataSource1
+    TabOrder = 0
+  end
+  object DBEdit2: TDBEdit
+    Left = 577
+    Top = 53
+    Width = 121
+    Height = 27
+    DataField = 'Nom_concurrent'
+    DataSource = DataSource1
+    TabOrder = 1
+  end
+  object DBEdit3: TDBEdit
+    Left = 577
+    Top = 93
+    Width = 121
+    Height = 27
+    DataField = 'Prenom_concurrent'
+    DataSource = DataSource1
+    TabOrder = 2
+  end
+  object DBEdit4: TDBEdit
+    Left = 577
+    Top = 126
+    Width = 121
+    Height = 27
+    DataField = 'Sexe_concur'
+    DataSource = DataSource1
+    TabOrder = 3
+  end
+  object DBEdit5: TDBEdit
+    Left = 281
+    Top = 29
+    Width = 121
+    Height = 27
+    DataField = 'Class_concur'
+    DataSource = DataSource1
+    TabOrder = 4
+  end
+  object DBLookupComboBox1: TDBLookupComboBox
+    Left = 257
+    Top = 72
+    Width = 145
+    Height = 27
+    DataField = 'Code_specialite'
+    DataSource = DataSource1
+    KeyField = 'Code_specialite'
+    ListField = 'nom_specialite'
+    ListSource = DataSource2
+    TabOrder = 5
+  end
+  object DBLookupComboBox2: TDBLookupComboBox
+    Left = 257
+    Top = 112
+    Width = 145
+    Height = 27
+    DataField = 'Num_club'
+    DataSource = DataSource1
+    KeyField = 'Num_club'
+    ListField = 'Nom_club'
+    ListSource = DataSource3
+    TabOrder = 6
+  end
+  object DBGrid1: TDBGrid
+    Left = 8
+    Top = 176
+    Width = 845
+    Height = 273
+    DataSource = DataSource1
+    ReadOnly = True
+    TabOrder = 7
+    TitleFont.Charset = ANSI_CHARSET
+    TitleFont.Color = clWindowText
+    TitleFont.Height = -16
+    TitleFont.Name = 'Times New Roman'
+    TitleFont.Style = [fsBold]
+    Columns = <
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Code_concurrent'
+        Width = 60
+        Visible = True
+      end
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Nom_concurrent'
+        Width = 100
+        Visible = True
+      end
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Prenom_concurrent'
+        Width = 100
+        Visible = True
+      end
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Sexe_concur'
+        Width = 100
+        Visible = True
+      end
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Class_concur'
+        Width = 200
+        Visible = True
+      end
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Code_specialite'
+        Visible = True
+      end
+      item
+        Expanded = False
+        FieldName = 'Num_club'
+        Visible = True
+      end>
+  end
+  object BitBtn1: TBitBtn
+    Left = 344
+    Top = 455
+    Width = 131
+    Height = 36
+    Caption = '&'#1582#1585#1608#1580
+    Kind = bkClose
+    NumGlyphs = 2
+    TabOrder = 8
+  end
+  object BitBtn2: TBitBtn
+    Left = 8
+    Top = 18
+    Width = 129
+    Height = 40
+    Caption = 'BitBtn2'
+    Glyph.Data = {
+      76010000424D7601000000000000760000002800000020000000100000000100
+      04000000000000010000130B0000130B00001000000000000000000000000000
+      800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF0033333333B333
+      333B33FF33337F3333F73BB3777BB7777BB3377FFFF77FFFF77333B000000000
+      0B3333777777777777333330FFFFFFFF07333337F33333337F333330FFFFFFFF
+      07333337F33333337F333330FFFFFFFF07333337F33333337F333330FFFFFFFF
+      07333FF7F33333337FFFBBB0FFFFFFFF0BB37777F3333333777F3BB0FFFFFFFF
+      0BBB3777F3333FFF77773330FFFF000003333337F333777773333330FFFF0FF0
+      33333337F3337F37F3333330FFFF0F0B33333337F3337F77FF333330FFFF003B
+      B3333337FFFF77377FF333B000000333BB33337777777F3377FF3BB3333BB333
+      3BB33773333773333773B333333B3333333B7333333733333337}
+    NumGlyphs = 2
+    TabOrder = 9
+    OnClick = BitBtn2Click
+  end
+  object BitBtn3: TBitBtn
+    Left = 8
+    Top = 64
+    Width = 129
+    Height = 41
+    Caption = 'BitBtn3'
+    Glyph.Data = {
+      76010000424D7601000000000000760000002800000020000000100000000100
+      04000000000000010000130B0000130B00001000000000000000000000000000
+      800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00333333330070
+      7700333333337777777733333333008088003333333377F73377333333330088
+      88003333333377FFFF7733333333000000003FFFFFFF77777777000000000000
+      000077777777777777770FFFFFFF0FFFFFF07F3333337F3333370FFFFFFF0FFF
+      FFF07F3FF3FF7FFFFFF70F00F0080CCC9CC07F773773777777770FFFFFFFF039
+      99337F3FFFF3F7F777F30F0000F0F09999937F7777373777777F0FFFFFFFF999
+      99997F3FF3FFF77777770F00F000003999337F773777773777F30FFFF0FF0339
+      99337F3FF7F3733777F30F08F0F0337999337F7737F73F7777330FFFF0039999
+      93337FFFF7737777733300000033333333337777773333333333}
+    NumGlyphs = 2
+    TabOrder = 10
+  end
+  object BitBtn4: TBitBtn
+    Left = 8
+    Top = 111
+    Width = 129
+    Height = 39
+    Caption = 'BitBtn4'
+    Glyph.Data = {
+      76010000424D7601000000000000760000002800000020000000100000000100
+      04000000000000010000120B0000120B00001000000000000000000000000000
+      800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00333333000000
+      000033333377777777773333330FFFFFFFF03FF3FF7FF33F3FF700300000FF0F
+      00F077F777773F737737E00BFBFB0FFFFFF07773333F7F3333F7E0BFBF000FFF
+      F0F077F3337773F3F737E0FBFBFBF0F00FF077F3333FF7F77F37E0BFBF00000B
+      0FF077F3337777737337E0FBFBFBFBF0FFF077F33FFFFFF73337E0BF0000000F
+      FFF077FF777777733FF7000BFB00B0FF00F07773FF77373377373330000B0FFF
+      FFF03337777373333FF7333330B0FFFF00003333373733FF777733330B0FF00F
+      0FF03333737F37737F373330B00FFFFF0F033337F77F33337F733309030FFFFF
+      00333377737FFFFF773333303300000003333337337777777333}
+    NumGlyphs = 2
+    TabOrder = 11
+  end
+  object DataSource1: TDataSource
+    DataSet = DataModule2.Concurrent
+    Left = 688
+    Top = 144
+  end
+  object DataSource2: TDataSource
+    DataSet = DataModule2.Specialite
+    Left = 312
+    Top = 72
+  end
+  object DataSource3: TDataSource
+    DataSet = DataModule2.Club
+    Left = 256
+    Top = 112
+  end
+end

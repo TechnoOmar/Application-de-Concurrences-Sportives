@@ -1,0 +1,91 @@
+object Form6: TForm6
+  Left = 0
+  Top = 0
+  BiDiMode = bdRightToLeft
+  Caption = 'Form6'
+  ClientHeight = 387
+  ClientWidth = 691
+  Color = clBtnFace
+  Font.Charset = ANSI_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -16
+  Font.Name = 'Times New Roman'
+  Font.Style = [fsBold]
+  OldCreateOrder = False
+  ParentBiDiMode = False
+  PixelsPerInch = 96
+  TextHeight = 19
+  object Label1: TLabel
+    Left = 482
+    Top = 24
+    Width = 109
+    Height = 19
+    Caption = 'Cat_ masculines'
+  end
+  object Edit1: TEdit
+    Left = 355
+    Top = 21
+    Width = 121
+    Height = 27
+    TabOrder = 0
+  end
+  object DBGrid1: TDBGrid
+    Left = 8
+    Top = 90
+    Width = 530
+    Height = 232
+    DataSource = DataSource1
+    ReadOnly = True
+    TabOrder = 1
+    TitleFont.Charset = ANSI_CHARSET
+    TitleFont.Color = clWindowText
+    TitleFont.Height = -16
+    TitleFont.Name = 'Times New Roman'
+    TitleFont.Style = [fsBold]
+    Columns = <
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Cat_ masculines'
+        Width = 300
+        Visible = True
+      end>
+  end
+  object BitBtn1: TBitBtn
+    Left = 256
+    Top = 328
+    Width = 113
+    Height = 35
+    Caption = 'BitBtn1'
+    TabOrder = 2
+  end
+  object BitBtn2: TBitBtn
+    Left = 544
+    Top = 144
+    Width = 139
+    Height = 36
+    Caption = 'BitBtn2'
+    TabOrder = 3
+  end
+  object BitBtn3: TBitBtn
+    Left = 544
+    Top = 188
+    Width = 139
+    Height = 35
+    Caption = 'BitBtn3'
+    TabOrder = 4
+  end
+  object BitBtn4: TBitBtn
+    Left = 544
+    Top = 232
+    Width = 139
+    Height = 34
+    Caption = 'BitBtn4'
+    TabOrder = 5
+  end
+  object DataSource1: TDataSource
+    DataSet = DataModule2.Categorie_masculines
+    Left = 64
+    Top = 24
+  end
+end

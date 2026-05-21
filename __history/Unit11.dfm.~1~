@@ -1,0 +1,225 @@
+object Form11: TForm11
+  Left = 0
+  Top = 0
+  Caption = 'Form11'
+  ClientHeight = 293
+  ClientWidth = 849
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Label1: TLabel
+    Left = 728
+    Top = 27
+    Width = 66
+    Height = 13
+    Caption = 'Code_activite'
+    FocusControl = DBEdit1
+  end
+  object Label2: TLabel
+    Left = 716
+    Top = 67
+    Width = 82
+    Height = 13
+    Caption = 'Activite_progrme'
+    FocusControl = DBEdit2
+  end
+  object Label3: TLabel
+    Left = 716
+    Top = 104
+    Width = 64
+    Height = 13
+    Caption = 'Date_activite'
+    FocusControl = DBEdit3
+  end
+  object Label4: TLabel
+    Left = 718
+    Top = 137
+    Width = 60
+    Height = 13
+    Caption = 'Lieu_activit'#233
+    FocusControl = DBEdit4
+  end
+  object Label5: TLabel
+    Left = 716
+    Top = 174
+    Width = 85
+    Height = 13
+    Caption = 'Occasion_Activite'
+    FocusControl = DBEdit5
+  end
+  object Label6: TLabel
+    Left = 714
+    Top = 208
+    Width = 70
+    Height = 13
+    Caption = 'Duree_activite'
+    FocusControl = DBEdit6
+  end
+  object Label7: TLabel
+    Left = 40
+    Top = 8
+    Width = 60
+    Height = 13
+    Caption = 'Nbr_arbitres'
+    FocusControl = DBEdit7
+  end
+  object Label8: TLabel
+    Left = 40
+    Top = 48
+    Width = 76
+    Height = 13
+    Caption = 'Nbr_wil_particip'
+    FocusControl = DBEdit8
+  end
+  object Label9: TLabel
+    Left = 40
+    Top = 88
+    Width = 88
+    Height = 13
+    Caption = 'Nbr_clubs_particip'
+    FocusControl = DBEdit9
+  end
+  object Label10: TLabel
+    Left = 40
+    Top = 128
+    Width = 74
+    Height = 13
+    Caption = 'Sexe_concerne'
+    FocusControl = DBEdit10
+  end
+  object Label11: TLabel
+    Left = 40
+    Top = 168
+    Width = 31
+    Height = 13
+    Caption = 'Classe'
+    FocusControl = DBEdit11
+  end
+  object Label12: TLabel
+    Left = 40
+    Top = 208
+    Width = 43
+    Height = 13
+    Caption = 'Code_wil'
+    FocusControl = DBEdit12
+  end
+  object DBEdit1: TDBEdit
+    Left = 576
+    Top = 24
+    Width = 134
+    Height = 21
+    DataField = 'Code_activite'
+    DataSource = DataSource1
+    TabOrder = 0
+  end
+  object DBEdit2: TDBEdit
+    Left = 576
+    Top = 64
+    Width = 134
+    Height = 21
+    DataField = 'Activite_progrme'
+    DataSource = DataSource1
+    TabOrder = 1
+  end
+  object DBEdit3: TDBEdit
+    Left = 576
+    Top = 101
+    Width = 134
+    Height = 21
+    DataField = 'Date_activite'
+    DataSource = DataSource1
+    TabOrder = 2
+  end
+  object DBEdit4: TDBEdit
+    Left = 554
+    Top = 137
+    Width = 158
+    Height = 21
+    DataField = 'Lieu_activit'#233
+    DataSource = DataSource1
+    TabOrder = 3
+  end
+  object DBEdit5: TDBEdit
+    Left = 492
+    Top = 181
+    Width = 218
+    Height = 21
+    DataField = 'Occasion_Activite'
+    DataSource = DataSource1
+    TabOrder = 4
+  end
+  object DBEdit6: TDBEdit
+    Left = 554
+    Top = 208
+    Width = 154
+    Height = 21
+    DataField = 'Duree_activite'
+    DataSource = DataSource1
+    TabOrder = 5
+  end
+  object DBEdit7: TDBEdit
+    Left = 40
+    Top = 24
+    Width = 134
+    Height = 21
+    DataField = 'Nbr_arbitres'
+    DataSource = DataSource1
+    TabOrder = 6
+  end
+  object DBEdit8: TDBEdit
+    Left = 40
+    Top = 64
+    Width = 134
+    Height = 21
+    DataField = 'Nbr_wil_particip'
+    DataSource = DataSource1
+    TabOrder = 7
+  end
+  object DBEdit9: TDBEdit
+    Left = 40
+    Top = 104
+    Width = 134
+    Height = 21
+    DataField = 'Nbr_clubs_particip'
+    DataSource = DataSource1
+    TabOrder = 8
+  end
+  object DBEdit10: TDBEdit
+    Left = 40
+    Top = 144
+    Width = 264
+    Height = 21
+    DataField = 'Sexe_concerne'
+    DataSource = DataSource1
+    TabOrder = 9
+  end
+  object DBEdit11: TDBEdit
+    Left = 40
+    Top = 184
+    Width = 394
+    Height = 21
+    DataField = 'Classe'
+    DataSource = DataSource1
+    TabOrder = 10
+  end
+  object DBEdit12: TDBEdit
+    Left = 40
+    Top = 224
+    Width = 134
+    Height = 21
+    DataField = 'Code_wil'
+    DataSource = DataSource1
+    TabOrder = 11
+  end
+  object DataSource1: TDataSource
+    DataSet = DataModule2.Activite
+    Left = 408
+    Top = 104
+  end
+end

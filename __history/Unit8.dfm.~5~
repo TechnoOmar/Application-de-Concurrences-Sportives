@@ -1,0 +1,95 @@
+object Form8: TForm8
+  Left = 0
+  Top = 0
+  BiDiMode = bdRightToLeft
+  Caption = 'Form8'
+  ClientHeight = 335
+  ClientWidth = 667
+  Color = clBtnFace
+  Font.Charset = ANSI_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -16
+  Font.Name = 'Times New Roman'
+  Font.Style = [fsBold]
+  OldCreateOrder = False
+  ParentBiDiMode = False
+  PixelsPerInch = 96
+  TextHeight = 19
+  object Label1: TLabel
+    Left = 430
+    Top = 27
+    Width = 112
+    Height = 19
+    Caption = #1575#1604#1589#1606#1601' '#1576#1575#1604#1606#1587#1576#1577' '#1604#1604#1575#1606#1575#1579
+    FocusControl = DBEdit1
+  end
+  object DBEdit1: TDBEdit
+    Left = 24
+    Top = 24
+    Width = 400
+    Height = 27
+    DataField = 'Cat_feminines'
+    DataSource = DataSource1
+    TabOrder = 0
+  end
+  object DBGrid1: TDBGrid
+    Left = 24
+    Top = 64
+    Width = 522
+    Height = 218
+    DataSource = DataSource1
+    TabOrder = 1
+    TitleFont.Charset = ANSI_CHARSET
+    TitleFont.Color = clWindowText
+    TitleFont.Height = -16
+    TitleFont.Name = 'Times New Roman'
+    TitleFont.Style = [fsBold]
+    Columns = <
+      item
+        Alignment = taCenter
+        Expanded = False
+        FieldName = 'Cat_feminines'
+        Width = 500
+        Visible = True
+      end>
+  end
+  object BitBtn1: TBitBtn
+    Left = 552
+    Top = 112
+    Width = 103
+    Height = 33
+    Caption = 'BitBtn1'
+    TabOrder = 2
+  end
+  object BitBtn2: TBitBtn
+    Left = 552
+    Top = 152
+    Width = 103
+    Height = 33
+    Caption = 'BitBtn2'
+    TabOrder = 3
+  end
+  object BitBtn3: TBitBtn
+    Left = 552
+    Top = 191
+    Width = 103
+    Height = 33
+    Caption = 'BitBtn3'
+    TabOrder = 4
+  end
+  object BitBtn4: TBitBtn
+    Left = 256
+    Top = 288
+    Width = 97
+    Height = 39
+    Caption = '&'#1582#1585#1608#1580
+    Kind = bkClose
+    NumGlyphs = 2
+    TabOrder = 5
+  end
+  object DataSource1: TDataSource
+    DataSet = DataModule2.Categorie_feminines
+    Left = 32
+    Top = 24
+  end
+end
